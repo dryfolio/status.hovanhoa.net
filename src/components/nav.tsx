@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from 'react';
 import {
 	RiBookOpenLine,
-	RiFilmLine,
 	RiGithubFill,
 	RiHome5Line,
 	RiImageLine,
@@ -23,7 +22,6 @@ const GALLERY_URL = 'https://gallery.hovanhoa.net';
 const MUSIC_URL = 'https://music.hovanhoa.net';
 const STATUS_URL = 'https://status.hovanhoa.net';
 const INFO_URL = 'https://info.hovanhoa.net';
-const MOVIE_URL = 'https://movie.hovanhoa.net';
 const GITHUB = 'hovanhoa';
 const TWITTER = '_hovanhoa_';
 const LINKEDIN = 'hovanhoa';
@@ -97,13 +95,6 @@ const COLUMNS: Column[] = [
 				icon: RiLinksLine,
 				external: true,
 			},
-			{
-				label: 'movie',
-				desc: 'watch log',
-				href: MOVIE_URL,
-				icon: RiFilmLine,
-				external: true,
-			},
 		],
 	},
 	{
@@ -148,7 +139,6 @@ const QUICK_LINKS = [
 	{ label: 'insight', href: INSIGHT_URL, tier: '' },
 	{ label: 'gallery', href: GALLERY_URL, tier: 'hidden lg:inline-flex' },
 	{ label: 'music', href: MUSIC_URL, tier: 'hidden lg:inline-flex' },
-	{ label: 'movie', href: MOVIE_URL, tier: 'hidden xl:inline-flex' },
 	{ label: 'status', href: STATUS_URL, tier: 'hidden xl:inline-flex' },
 ];
 
